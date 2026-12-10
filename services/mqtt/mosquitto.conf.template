@@ -16,3 +16,4 @@ topic shelly/# both 0 "" cofybox/$COFYBOX_ID/
 topic stat/# both 0 "" cofybox/$COFYBOX_ID/
 topic tele/# both 0 "" cofybox/$COFYBOX_ID/
 topic xky/# both 0 "" cofybox/$COFYBOX_ID/
+topic schedules/# both 0 "" cofybox/$COFYBOX_ID/
